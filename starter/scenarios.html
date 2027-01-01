@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Departures widget scenarios | Nadipaar Ferry Co-operative (fictional)</title>
+  <meta name="description" content="Every state of the nadipaar-departures widget, for partners and reviewers.">
+  <script src="nadipaar-departures.js" defer></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0 auto; padding: 1rem; max-width: 72rem; color: #1f1630; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+    figure { margin: 0; }
+    figcaption { font-size: .9rem; color: #5d5468; margin-top: .5rem; }
+  </style>
+</head>
+<body>
+  <h1>Departures widget: every state</h1>
+  <p>All times are frozen with the <code>now</code> attribute so the static feeds make sense. Partners would leave <code>now</code> out.</p>
+
+  <!-- TODO: one <figure> per scenario, each with a widget and a caption that says what it shows.
+       Include at least:
+         1. Bhuvanghat (feeds/BHG.json), limit 5
+         2. Bhuvanghat with short labels (labels="short")
+         3. Majhi Tapu stale feed (feeds/MJT-stale.json)
+         4. Chandrachar late evening, empty (feeds/CHC-empty.json, now="2027-01-15T21:10:00+05:30")
+         5. Kaithi Ghat, schema version 2 (feeds/KTG-v2.json), limit 6
+         6. Nayabazar Ghat with hostile text (feeds/NYB-xss.json)
+         7. Broken JSON (feeds/PPT-broken.json)
+         8. Missing feed (feeds/does-not-exist.json)
+         9. Unsupported version (feeds/SSC-v3.json)
+        10. A themed widget using --nadipaar-accent and ::part()
+       Use now="2027-01-15T07:42:00+05:30" unless the scenario says otherwise. -->
+  <div class="grid">
+  </div>
+
+  <p>Nadipaar Ferry Co-operative is fictional. All feed data is synthetic and created for Torodo.</p>
+</body>
+</html>
