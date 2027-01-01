@@ -6,7 +6,7 @@
   <title>Getting here | Sonmati Residency (fictional guest house)</title>
   <!-- Partner page 1 of 3. Do not change this page's CSS: it is the partner's.
        Only add the widget: (1) one script tag below, (2) one element in the sidebar. -->
-  <!-- (1) ADD THE WIDGET SCRIPT HERE -->
+  <script src="../nadipaar-departures.js" defer></script>
   <style>
     html { font-size: 62.5%; }                /* 1rem = 10px on this site */
     body {
@@ -53,8 +53,7 @@
       </main>
       <aside class="sidebar" aria-label="Boats from Bhuvanghat">
         <h2>Next boats</h2>
-        <!-- (2) ADD THE WIDGET HERE: Bhuvanghat feed (../feeds/BHG.json), 5 boats.
-                 For this static demo also set now="2027-01-15T07:42:00+05:30". -->
+        <nadipaar-departures src="../feeds/BHG.json" limit="5" now="2027-01-15T07:42:00+05:30"></nadipaar-departures>
         <p class="status">Live times by Nadipaar Ferry Co-operative (fictional).</p>
       </aside>
     </div>

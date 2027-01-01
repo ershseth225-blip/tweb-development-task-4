@@ -6,7 +6,7 @@
   <title>Notices | Chandrachar Upper Primary School (fictional)</title>
   <!-- Partner page 2 of 3. Do not change this page's CSS: it is the partner's.
        Only add the widget: (1) one script tag below, (2) one element in the narrow sidebar. -->
-  <!-- (1) ADD THE WIDGET SCRIPT HERE -->
+  <script src="../nadipaar-departures.js" defer></script>
   <style>
     *, *::before, *::after { box-sizing: content-box !important; }
     body {
@@ -39,8 +39,7 @@
     </div>
     <div class="sidebar">
       <h2>Boats from Chandrachar</h2>
-      <!-- (2) ADD THE WIDGET HERE: Chandrachar feed (../feeds/CHC.json), 4 boats.
-               For this static demo also set now="2027-01-15T07:42:00+05:30". -->
+      <nadipaar-departures src="../feeds/CHC.json" limit="4" now="2027-01-15T07:42:00+05:30"></nadipaar-departures>
     </div>
   </div>
 </body>
